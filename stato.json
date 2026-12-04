@@ -1,19 +1,19 @@
 {
  "offset": 0,
- "giornata": "2026-11-27",
+ "giornata": "2026-12-04",
  "correzioni": {},
  "inviate": [
-  "2026-10-10",
   "2026-10-16",
   "2026-10-23",
   "2026-10-27",
   "2026-10-31",
   "2026-11-06",
   "2026-11-21",
-  "2026-11-27"
+  "2026-11-27",
+  "2026-12-04"
  ],
  "ultimo_undici": [
-  "Dovbyk",
+  "Bakola",
   "Esposito Se.",
   "Goncalves",
   "Mancini",
@@ -25,7 +25,7 @@
   "Toure",
   "Zaniolo"
  ],
- "chiuso": true,
- "numero_giornata": 13,
- "numero_riferito_a": "2026-11-27"
+ "chiuso": false,
+ "numero_giornata": 14,
+ "numero_riferito_a": "2026-12-04"
 }
